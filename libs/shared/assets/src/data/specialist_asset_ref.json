@@ -2075,6 +2075,206 @@
         "name": "Renovated Pyramids",
         "icon_url": "assets/icons/dlc03/icon_content/sector_project/icon_3d_sector_project_0.webp"
     },
+    "37475": {
+        "name": "Auxilia",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_auxilia_0.webp"
+    },
+    "30456": {
+        "name": "Legionaries",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_legionnaire_0.webp"
+    },
+    "31821": {
+        "name": "Onagers",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_catapult_0.webp"
+    },
+    "37481": {
+        "name": "Scorpios",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_ballista_0.webp"
+    },
+    "37483": {
+        "name": "Equestrian Cavalry",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_equites_0.webp"
+    },
+    "37485": {
+        "name": "Praetorian Cavalry",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_pretorian_0.webp"
+    },
+    "31818": {
+        "name": "Slingers",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_slinger_0.webp"
+    },
+    "42286": {
+        "name": "Mob",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_rioter_0.webp"
+    },
+    "43664": {
+        "name": "Gladiators",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_murmillo_0.webp"
+    },
+    "37553": {
+        "name": "Troop Roman Celtic Auxilia",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_auxilia_0.webp"
+    },
+    "37554": {
+        "name": "Troop Roman Celtic Onager",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_catapult_0.webp"
+    },
+    "37555": {
+        "name": "Troop Roman Celtic Scorpion",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_ballista_0.webp"
+    },
+    "37556": {
+        "name": "Troop Roman Celtic Equites Cavalry",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_equites_0.webp"
+    },
+    "37552": {
+        "name": "Troop Roman Celtic Slinger",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_slinger_0.webp"
+    },
+    "42328": {
+        "name": "Troop Roman Celtic Rioter",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_rioter_celtic_0.webp"
+    },
+    "37500": {
+        "name": "Axe-Bearers",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_axe_infantry_0.webp"
+    },
+    "37501": {
+        "name": "Chariots",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_chariot_0.webp"
+    },
+    "55050": {
+        "name": "Voada's Axe Raiders",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_axe_infantry_0.webp"
+    },
+    "55052": {
+        "name": "Voada's Axe Raiders",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_axe_infantry_0.webp"
+    },
+    "55053": {
+        "name": "Voada's Axe Raiders",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_axe_infantry_0.webp"
+    },
+    "55120": {
+        "name": "Pirate Raid Troop Celtic Chariot",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_chariot_0.webp"
+    },
+    "44463": {
+        "name": "Voada's Ax Exiles",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_axe_infantry_0.webp"
+    },
+    "68188": {
+        "name": "Troop Roman Slinger VillaRecruitment",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_slinger_0.webp"
+    },
+    "68190": {
+        "name": "Troop Roman Celtic Slinger VillaRecruitment",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_slinger_0.webp"
+    },
+    "90955": {
+        "name": "Garrison",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_auxilia_0.webp"
+    },
+    "92904": {
+        "name": "Archers",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_archer_0.webp"
+    },
+    "92911": {
+        "name": "Troop Roman Celtic Archer",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_archer_0.webp"
+    },
+    "94995": {
+        "name": "Troop Roman Archer VillaRecruitment",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_archer_0.webp"
+    },
+    "94993": {
+        "name": "Troop Roman Auxilia VillaRecruitment",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_auxilia_0.webp"
+    },
+    "94994": {
+        "name": "Troop Roman Equites Cavalry VillaRecruitment",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_equites_0.webp"
+    },
+    "94991": {
+        "name": "Troop Roman Celtic Archer VillaRecruitment",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_archer_0.webp"
+    },
+    "94990": {
+        "name": "Troop Roman Celtic Auxilia VillaRecruitment",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_auxilia_0.webp"
+    },
+    "94992": {
+        "name": "Troop Roman Celtic Equites Cavalry VillaRecruitment",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_equites_0.webp"
+    },
+    "109628": {
+        "name": "Garrison Auxilia",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_auxilia_0.webp"
+    },
+    "109629": {
+        "name": "Garrison Archer",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_archer_0.webp"
+    },
+    "109630": {
+        "name": "Garrison Cavalry",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_pretorian_0.webp"
+    },
+    "153410": {
+        "name": "Troop Greco Roman Auxilia",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_auxilia_0.webp"
+    },
+    "153411": {
+        "name": "Troop Greco Roman Onager",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_catapult_0.webp"
+    },
+    "153412": {
+        "name": "Troop Greco Roman Scorpion",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_ballista_0.webp"
+    },
+    "153413": {
+        "name": "Troop Greco Roman Equites Cavalry",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_equites_0.webp"
+    },
+    "153414": {
+        "name": "Troop Greco Roman Slinger",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_slinger_0.webp"
+    },
+    "153415": {
+        "name": "Troop Greco Roman Rioter",
+        "icon_url": "assets/icons/dlc03/icon_content/military/icon_3d_unit_egypt_rioters_0.webp"
+    },
+    "153416": {
+        "name": "Troop Greco Roman Archer",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_archer_0.webp"
+    },
+    "153417": {
+        "name": "Dromedarii",
+        "icon_url": "assets/icons/dlc03/icon_content/military/icon_3d_unit_dromidarii_0.webp"
+    },
+    "153418": {
+        "name": "Kumatic Archers",
+        "icon_url": "assets/icons/dlc03/icon_content/military/icon_3d_unit_elite_archers_0.webp"
+    },
+    "172237": {
+        "name": "Troop Egyptian Legionary",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_legionnaire_0.webp"
+    },
+    "172234": {
+        "name": "Troop Celtic Legionary",
+        "icon_url": "assets/icons/base/icon_content/military/icon_3d_unit_legionnaire_0.webp"
+    },
+    "174563": {
+        "name": "Troop Egpytian Raider Spearmen",
+        "icon_url": "assets/icons/dlc03/icon_content/military/icon_3d_unit_raider_spearman_0.webp"
+    },
+    "174565": {
+        "name": "Troop Egyptian Raider Dromedarii",
+        "icon_url": "assets/icons/dlc03/icon_content/military/icon_3d_unit_dromidarii_0.webp"
+    },
+    "174566": {
+        "name": "Troop Egyptian Raider Elite Archers",
+        "icon_url": "assets/icons/dlc03/icon_content/military/icon_3d_unit_elite_archers_0.webp"
+    },
     "151701": {
         "name": "Sistrums",
         "icon_url": "assets/icons/dlc03/icon_content/production_goods/icon_3d_sistrum_rattle_goods_0.webp"
