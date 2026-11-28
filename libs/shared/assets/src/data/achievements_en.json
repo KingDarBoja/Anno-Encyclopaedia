@@ -739,7 +739,7 @@
                 "guid": "80903",
                 "name": "Achievement_Set9_04_Change_Skin_90_Buildings",
                 "title": "De Novo",
-                "description": "Change a building's Skin with the Cosmetic Tool 9 times.",
+                "description": "Use the Cosmetic Tool to change skins 9 times.",
                 "icon_url": "assets/icons/base/icon_content/achievements/achievement_set9_04_0.webp",
                 "difficulty": "Bronze",
                 "points": 15
@@ -863,7 +863,7 @@
                 "guid": "80916",
                 "name": "Achievement_Set10_08_Have_2700_Extra_Liberti_Workforce",
                 "title": "Libertine Liberty",
-                "description": "Have at least 2700 excess Workforce.",
+                "description": "Have at least 2700 excess Liberti Workforce.",
                 "icon_url": "assets/icons/base/icon_content/achievements/achievement_set10_08_0.webp",
                 "difficulty": "Bronze",
                 "points": 15

@@ -7847,6 +7847,74 @@
             }
         ]
     },
+    "149831": {
+        "uid": 149831,
+        "name": "HoF Ornament Roman 7x8 Mausoleum",
+        "title": "Sylvan Mausoleum",
+        "description": "A family name eternalized, living on in its many branches.",
+        "origin": "Base",
+        "icon_url": "assets/icons/base/icon_content/ornaments/hall_of_fame/icon_3d_mausoleum_0.webp",
+        "prestige": 56,
+        "cost": 1000,
+        "construction_groups": [
+            {
+                "top_level_guid": "80961",
+                "construction_group_guid": "80617"
+            },
+            {
+                "top_level_guid": "80966",
+                "construction_group_guid": "80954"
+            },
+            {
+                "top_level_guid": "80617",
+                "construction_group_guid": "80617"
+            },
+            {
+                "top_level_guid": "80954",
+                "construction_group_guid": "80954"
+            },
+            {
+                "top_level_guid": "14194",
+                "construction_group_guid": "80617"
+            },
+            {
+                "top_level_guid": "14194",
+                "construction_group_guid": "80954"
+            },
+            {
+                "top_level_guid": "96841",
+                "construction_group_guid": "80617"
+            },
+            {
+                "top_level_guid": "96841",
+                "construction_group_guid": "80954"
+            },
+            {
+                "top_level_guid": "96842",
+                "construction_group_guid": "80617"
+            },
+            {
+                "top_level_guid": "96843",
+                "construction_group_guid": "80954"
+            },
+            {
+                "top_level_guid": "153558",
+                "construction_group_guid": "80617"
+            },
+            {
+                "top_level_guid": "153558",
+                "construction_group_guid": "80954"
+            },
+            {
+                "top_level_guid": "153559",
+                "construction_group_guid": "80617"
+            },
+            {
+                "top_level_guid": "153561",
+                "construction_group_guid": "80954"
+            }
+        ]
+    },
     "92804": {
         "uid": 92804,
         "name": "Ornament Roman Meshgraph Hedge 01",

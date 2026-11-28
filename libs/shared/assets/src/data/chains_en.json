@@ -4839,7 +4839,7 @@
         "uid": 152950,
         "canon_name": "production_ivory_caskets",
         "name": "Ivory Caskets",
-        "description": "Magisterial receptacles for papyrii and c., often carved with religious imagery.",
+        "description": "Magisterial receptacles for papyri and c., often carved with religious imagery.",
         "output_building": {
             "guid": 152734,
             "std_name": "Production Household Greco Roman Ivory Casket",
